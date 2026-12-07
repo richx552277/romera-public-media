@@ -665,6 +665,15 @@
       "epoch": 2,
       "previous": "6ee9919800e9d0205fa3babcd5b884963db3e571929e626a5f438a027161281f",
       "hash": "5380f9f419613808f9636e954ffdbe285a431f3e7c5819d4f7c800b46007a0df"
+    },
+    {
+      "seq": 65,
+      "at": "2026-12-07T08:01:06.281259+00:00",
+      "kind": "DRAFT_RECORDED",
+      "run": "47775929284",
+      "epoch": 2,
+      "previous": "5380f9f419613808f9636e954ffdbe285a431f3e7c5819d4f7c800b46007a0df",
+      "hash": "59de3319ef9caf178b7c0660eb62a636977217837054f1b29ebcf68f4dfc1260"
     }
   ],
   "handoff": {
@@ -1695,10 +1704,71 @@
         ]
       },
       "cloud-20261207": {
-        "status": "DRAFT_INTENT",
+        "status": "HOLD",
         "run": "47775929284",
         "at": "2026-12-07T07:58:44.431338+00:00",
-        "resume_allowed": false
+        "resume_allowed": false,
+        "video_sha256": null,
+        "rendered": false,
+        "reason": "HOLD",
+        "automated_quality_pass": false,
+        "publication": "HOLD",
+        "persisted": true,
+        "archive_path": "cloud-auto/private-drafts/cloud-20261207-47775929284.nacl",
+        "archive_sha256": "96b3d9d3275e2694954e8bd56929a9a4bdef0935314655f3d5e4ac93f332f77e",
+        "encrypted": true,
+        "storage_readback": true,
+        "encryption_roundtrip": true,
+        "provider_diagnostics": [
+          {
+            "path": "calibration/qwen2.5-unshown-props/language-review-provider.json",
+            "done": true,
+            "done_reason": "stop",
+            "eval_count": 69
+          },
+          {
+            "path": "calibration/gemma3-unshown-props/language-review-provider.json",
+            "done": true,
+            "done_reason": "stop",
+            "eval_count": 60
+          },
+          {
+            "path": "calibration/gemma3-positive/language-review-provider.json",
+            "done": true,
+            "done_reason": "stop",
+            "eval_count": 55
+          },
+          {
+            "path": "calibration/qwen2.5-positive/language-review-provider.json",
+            "done": true,
+            "done_reason": "stop",
+            "eval_count": 72
+          },
+          {
+            "path": "cycles/cloud-20261204/attempt-1/planner-provider.json",
+            "done": true,
+            "done_reason": "stop",
+            "eval_count": 69
+          },
+          {
+            "path": "cycles/cloud-20261204/attempt-2/planner-provider.json",
+            "done": true,
+            "done_reason": "stop",
+            "eval_count": 69
+          },
+          {
+            "path": "cycles/cloud-20261207/attempt-1/planner-provider.json",
+            "done": true,
+            "done_reason": "stop",
+            "eval_count": 73
+          },
+          {
+            "path": "cycles/cloud-20261207/attempt-2/planner-provider.json",
+            "done": true,
+            "done_reason": "stop",
+            "eval_count": 64
+          }
+        ]
       }
     }
   },
