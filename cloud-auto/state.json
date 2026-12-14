@@ -728,6 +728,15 @@
       "epoch": 2,
       "previous": "67aff03177653ce57547f47bac998f023d0e1f0d642d78406fcb91938ead3562",
       "hash": "92f8f2638c08dc08051dd46049ccdc44c797fb452cf5e01dbbb562204dbca3de"
+    },
+    {
+      "seq": 72,
+      "at": "2026-12-14T13:57:36.350918+00:00",
+      "kind": "DRAFT_INTENT",
+      "run": "49302570541",
+      "epoch": 2,
+      "previous": "92f8f2638c08dc08051dd46049ccdc44c797fb452cf5e01dbbb562204dbca3de",
+      "hash": "e6efdbfe6efaea8d6238c8998a258d71681d53f0dabb4d09dac5971d37f3f4db"
     }
   ],
   "handoff": {
@@ -1890,6 +1899,12 @@
             "eval_count": 69
           }
         ]
+      },
+      "cloud-20261214": {
+        "status": "DRAFT_INTENT",
+        "run": "49302570541",
+        "at": "2026-12-14T13:57:36.350900+00:00",
+        "resume_allowed": false
       }
     }
   },
