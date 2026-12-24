@@ -6,7 +6,7 @@
   "support": "ZF-DEV",
   "epoch": 2,
   "kill_switch": true,
-  "active_run": "51521958555",
+  "active_run": null,
   "jobs": [
     {
       "id": "romera-001",
@@ -854,6 +854,15 @@
       "epoch": 2,
       "previous": "3c5267782b9e0244a5f47b15bda04e69df2b28e958a81f8bb63f0a270e8173c1",
       "hash": "d1c7c947183dcf6195b70b0fd42a2758d0e1d71cc04c143751f71411b97e64ad"
+    },
+    {
+      "seq": 86,
+      "at": "2026-12-24T06:00:20.988739+00:00",
+      "kind": "LOCK_RELEASED",
+      "run": "51521958555",
+      "epoch": 2,
+      "previous": "d1c7c947183dcf6195b70b0fd42a2758d0e1d71cc04c143751f71411b97e64ad",
+      "hash": "1c908efd703aaf6f876baf75421f31f76c9a62c35bd89f9b181418184af95eff"
     }
   ],
   "handoff": {
